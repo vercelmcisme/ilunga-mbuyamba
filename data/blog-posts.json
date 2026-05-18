@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seed-1",
+    "slug": "installation-du-nouveau-comite-de-gestion",
+    "title": "Installation du nouveau comite de gestion de l ISTA-Kinshasa",
+    "category": "Institution",
+    "excerpt": "Une nouvelle sequence de gouvernance s ouvre pour renforcer la formation technique, la recherche appliquee et les partenariats.",
+    "body": "Cette publication de demonstration peut etre remplacee depuis l interface administrative.\n\nElle sert a valider le rendu du blog public et le fonctionnement de la publication.",
+    "status": "published",
+    "createdAt": "2026-01-12T08:00:00.000Z",
+    "updatedAt": "2026-01-12T08:00:00.000Z"
+  },
+  {
+    "id": "seed-2",
+    "slug": "intelligence-artificielle-et-formation-technique",
+    "title": "Intelligence artificielle et formation technique",
+    "category": "Recherche",
+    "excerpt": "Quelques pistes pour relier les projets d IA aux besoins concrets des etudiants, des laboratoires et des entreprises.",
+    "body": "L intelligence artificielle offre un terrain de travail important pour les institutions techniques.\n\nL enjeu consiste a former des competences capables de concevoir, tester et maintenir des solutions utiles.",
+    "status": "published",
+    "createdAt": "2026-01-08T08:00:00.000Z",
+    "updatedAt": "2026-01-08T08:00:00.000Z"
+  }
+]

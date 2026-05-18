@@ -1,0 +1,11 @@
+packages:
+  - .
+
+onlyBuiltDependencies:
+  - esbuild
+  - lightningcss
+  - unrs-resolver
+
+allowBuilds:
+  esbuild: true
+  unrs-resolver: true
